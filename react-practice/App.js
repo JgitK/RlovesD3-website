@@ -1,4 +1,4 @@
-import Barplot from "/Barplot.jsx";
+import Barplot from "./Barplot.jsx";
 
 const App = () => {
   return (
