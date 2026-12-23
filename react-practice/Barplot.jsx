@@ -6,6 +6,9 @@ const Barplot = () => {
             <Rectangle />
             <Rectangle />
             <Rectangle />
+            <Rectangle />
         </div>
     )
 }
+
+export default Barplot

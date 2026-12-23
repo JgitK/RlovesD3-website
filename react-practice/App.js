@@ -1,4 +1,4 @@
-import Rectangle from "./Rectangle";
+import Barplot from "/Barplot.jsx";
 
 const App = () => {
   return (
