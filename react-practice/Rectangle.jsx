@@ -11,3 +11,5 @@ const Rectangle = () => {
     />
   );
 };
+
+export default Rectangle
