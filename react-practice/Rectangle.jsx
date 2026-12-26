@@ -1,10 +1,10 @@
-const Rectangle = () => {
+const Rectangle = ({color, size}) => {
   return (
     <div
       style={{
-        width: "120px",
+        width: size,
         height: "60px",
-        backgroundColor: "dodgerBlue",
+        backgroundColor: color,
         borderRadius: 4,
         margin: 4,
       }}

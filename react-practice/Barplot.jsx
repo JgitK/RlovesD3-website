@@ -1,12 +1,27 @@
 import Rectangle from "./Rectangle.jsx"
 
-const Barplot = () => {
+const dataAvg = (data) => {
+    return(
+    data.reduce((sum, currentValue) => sum + currentValue) / data.length
+    )
+  }
+
+const Barplot = ({ data }) => {
+
+    const avg = dataAvg(data);
+
     return(
         <div>
-            <Rectangle />
-            <Rectangle />
-            <Rectangle />
-            <Rectangle />
+            {data.map((n, i) => {
+                return(
+                <Rectangle 
+                key={i} 
+                size = {n} 
+                color = {n > avg ? "blue" : "grey"}
+                />
+                )
+            })
+        }
         </div>
     )
 }
